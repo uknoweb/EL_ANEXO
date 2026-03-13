@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gramos de Humildad SPA</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/lucide-react@latest/dist/lucide-react.umd.js"></script>
+    <style>
+        body {
+            background-color: #000000; 
+            color: #CCFF00; 
+            font-family: monospace; 
+        }
+        .border-industrial {
+            border: 2px solid #CCFF00; 
+            padding: 10px; 
+        }
+    </style>
+</head>
+<body>
+    <div class="container mx-auto text-center">
+        <h1 class="text-4xl font-bold">Gramos de Humildad</h1>
+        <div class="border-industrial my-4">
+            <h2 class="text-2xl">Donation Module</h2>
+            <p>CLABE: 710969000013102384</p>
+            <input type="file" id="receipt" />
+            <button onclick="uploadReceipt()">Upload Receipt</button>
+        </div>
+        <div class="border-industrial my-4">
+            <h2 class="text-2xl">Minigames</h2>
+            <button onclick="startCrashGame()">Crash/El Vuelo del Padrino</button>
+            <button onclick="startDiceGame()">Dice Game</button>
+            <button onclick="startMinesweeper()">Minesweeper</button>
+        </div>
+        <div class="border-industrial my-4">
+            <h2 class="text-2xl">Admin Panel</h2>
+            <input type="password" id="adminPassword" placeholder="Enter password" />
+            <button onclick="manageBalance()">Manage Balance</button>
+        </div>
+    </div>
+
+    <script>
+        function uploadReceipt() {
+            // Placeholder for receipt upload logic
+            alert("Receipt upload functionality to be implemented.");
+        }
+
+        function startCrashGame() {
+            // Placeholder for the Crash game logic
+            const balance = localStorage.getItem('balance') || 0;
+            alert(`Starting Crash Game with a balance of ${balance}`);
+        }
+
+        function startDiceGame() {
+            // Placeholder for the Dice game logic
+            alert("Starting Dice Game");
+        }
+
+        function startMinesweeper() {
+            // Placeholder for Minesweeper game logic
+            alert("Starting Minesweeper");
+        }
+
+        function manageBalance() {
+            const password = document.getElementById('adminPassword').value;
+            if (password === 'padrino2026') {
+                alert("Access granted to balance management.");
+            } else {
+                alert("Access denied.");
+            }
+        }
+    </script>
+</body>
+</html>
